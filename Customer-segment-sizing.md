@@ -1,6 +1,6 @@
 The app is aimed at patients suffering from anomic aphasia. The app focuses on helping patients name people or objects. The app will be only on the Android market. The ideal target customer is a caregiver who searches for therapeutic apps online, finds our app and uses it. We want to understand what the size of this target market is. The customer selection waterfall is as follows. 
 
-    Caregiver -> Patient -> "Total stroke victims" -> "Anomia-related rehabilitation" -> Urban patients -> Of a minimum income level -> With internet access. 
+`Caregiver -> Patient -> "Total stroke victims" -> "Anomia-related rehabilitation" -> Urban patients -> Of a minimum income level -> With internet access.` 
 
 Further, we think that the caregiver who searches for apps online will be within a certain age group, something like 20 to 40. 
 
